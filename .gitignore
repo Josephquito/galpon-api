@@ -2,3 +2,7 @@ node_modules/
 dist/
 .env
 .DS_Store
+esp/secrets.yaml
+esp/.esphome/
+esp/.device-builder*
+firmware/
